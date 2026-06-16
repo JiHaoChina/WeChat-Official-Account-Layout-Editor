@@ -1,2 +1,28 @@
-# WeChat-Official-Account-Layout-Editor
-WeChat Article Layout Editor
+# 微信公众号文章排版工具
+
+一个 React + Vite 单页应用，用于撰写和排版微信公众号风格的股票/量化文章。左侧编辑 Markdown，右侧实时预览微信公众号移动端效果，并支持一键复制内联样式 HTML。
+
+## 功能
+
+- Markdown 编辑与实时预览
+- 8 套股票/量化文章模板主题
+- 微信公众号兼容的标题/副标题结构
+- 表格、引用、代码块、列表、分割线排版
+- `[数据: +3.21%]` / `[数据: -1.05%]` 自动按 A 股习惯着色
+- 一键复制不含 `<html>/<head>/<body>` 的 HTML 片段
+
+## 本地运行
+
+```bash
+npm install
+npm run dev
+```
+
+打开 `http://127.0.0.1:5173/`。
+
+## 构建与测试
+
+```bash
+npm test
+npm run build
+```
